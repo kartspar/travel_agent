@@ -1,0 +1,25 @@
+
+[tool.poetry]
+name = "ai-travel-agent"
+version = "0.1.1"
+description = ""
+authors = ["Nir Bar"]
+readme = "README.md"
+packages = [{include = "agents"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+python-dotenv = "^1.0.1"
+langchain = ">=0.2.0, <0.3.0"
+langchain-openai = ">=0.1.0, <0.2.0"
+langgraph = "^0.2.0"
+grandalf = "^0.8"
+sendgrid = "^6.11.0"
+streamlit = "^1.38.0"
+langchain-groq = "^0.1.0"
+ddgs = "^9.5.4"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
